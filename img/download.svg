@@ -1,0 +1,10 @@
+<!-- save as images/favicon.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="none"></rect>
+  <g>
+    <path d="M36 6h-8v6h8z" fill="#c59a2a"></path>
+    <path d="M20 16h24v6H20z" fill="#e6c77a"></path>
+    <path d="M18 28c0 6.6 5.4 12 12 12s12-5.4 12-12V18H18v10z" fill="#c59a2a"></path>
+    <path d="M22 28v8c0 4.4 3.6 8 8 8s8-3.6 8-8v-8H22z" fill="#fff" opacity="0.08"></path>
+  </g>
+</svg>
